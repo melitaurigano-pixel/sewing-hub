@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>პოლოს მაისურებისა და ჰუდების დამზადება | კონფიგურატორი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- 1. ნავიგაცია -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>ATELIER STUDIO</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#polo-section">პოლო</a>
+        <a href="#hoodie-section">ჰუდი</a>
+        <a href="#calculator-section">ფასის კალკულატორი</a>
+      </nav>
+      <a href="#calculator-section" class="btn btn-primary btn-sm">შეკვეთის გაფორმება</a>
+    </div>
+  </header>
+
+  <!-- 2. მთავარი სექცია (Hero) -->
+  <section class="hero-section">
+    <div class="container hero-inner">
+      <span class="hero-badge">ინდივიდუალური კერვა & ბრენდირება</span>
+      <h1>კორპორატიული პოლო მაისურები და ჰუდები თქვენი ბრენდის სტილში</h1>
+      <p>
+        ააწყვეთ სასურველი მოდელი ონლაინ: შეარჩიეთ ქსოვილი, ფერი, მკლავის სიგრძე, ჯიბეებისა და ელვის კონსტრუქცია, ატვირთეთ ლოგო და დაითვალეთ ზუსტი ღირებულება.
+      </p>
+      <div class="hero-actions">
+        <a href="#polo-section" class="btn btn-primary">პოლოს კონფიგურატორი</a>
+        <a href="#hoodie-section" class="btn btn-outline">ჰუდის კონფიგურატორი</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. მოდული 1: კომპანიების ლოგოების მორბენალი სტრიქონი -->
+  <section id="marquee-module" aria-label="ჩვენი კლიენტები"></section>
+
+  <!-- 4. მოდული 2: პოლოს ინტერაქტიული დაფა -->
+  <section id="polo-section" class="module-section">
+    <div class="container">
+      <div id="polo-board-module"></div>
+    </div>
+  </section>
+
+  <!-- 5. მოდული 3: ჰუდის ინტერაქტიული დაფა -->
+  <section id="hoodie-section" class="module-section module-alt">
+    <div class="container">
+      <div id="hoodie-board-module"></div>
+    </div>
+  </section>
+
+  <!-- 6. მოდული 4: ზომების მატრიცა, კალკულატორი და შეკვეთის ფორმა -->
+  <section id="calculator-section" class="module-section">
+    <div class="container">
+      <div id="calculator-order-module"></div>
+    </div>
+  </section>
+
+  <!-- 7. ფუტერი -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 კორპორატიული სამოსის წარმოება — ყველა უფლება დაცულია.</p>
+    </div>
+  </footer>
+
+  <!-- მოდულების სკრიპტები -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
